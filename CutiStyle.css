@@ -1,0 +1,331 @@
+body {
+    margin: 0;
+    font-family: 'poppins';
+    background: url(bg.jpg) no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+/*HEAD*/
+.menu ul {
+    list-style: none;
+    text-align: center;
+}
+
+.menu li {
+    display: inline;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    font-size: 1.2rem;
+    text-shadow: 0px 0px 10px rgb(0, 0, 0);
+    text-decoration-line: none;
+
+    transition: all 0.8s ease;
+}
+
+.menu a:hover {
+    text-decoration-line: underline;
+    text-shadow: 0px 0px 40px rgb(255, 255, 255);
+}
+
+
+/*C1*/
+.c1-text h1 {
+    color: white;
+    font-size: 5.5rem;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0px 0px 10px black;
+
+    position: absolute;
+    bottom: 40%;
+    left: 4%;
+}
+
+
+#travel {
+    color: rgb(9, 111, 185);
+}
+
+.c1-text p {
+    color: white;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0px 0px 20px black;
+    padding: 10px;
+
+    position: absolute;
+    bottom: 28%;
+    left: 4%;
+}
+
+#welcome {
+    font-size: 2rem;
+}
+
+.c1-btn a {
+    color: white;
+    text-decoration-line: none;
+    transition: all 0.8s ease;
+}
+
+.c1-btn a:hover {
+    color: rgb(9, 111, 185);
+}
+
+.c1-btn-tempah {
+    color: white;
+    font-family: 'poppins';
+    font-size: 1.2rem;
+    padding: 15px;
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+    background-color: rgb(9, 111, 185);
+    border: none;
+    border-radius: 20px;
+    transition: all 0.8s ease;
+}
+
+.c1-btn-tempah:hover {
+    transform: scale(1.2);
+    color: rgb(9, 111, 185);
+    background-color: white;
+    box-shadow: 0px 0px 10px black;
+}
+
+
+.c1-img1 img {
+    height: 250px;
+    width: auto;
+
+    position: absolute;
+    right: 2%;
+    bottom: 5%;
+
+    opacity: 0;
+    transform: skew(-10deg, 8deg) scale(0.5);
+    animation: up1 1s ease forwards;
+}
+
+@keyframes up1 {
+    to {
+        right: 2%;
+        bottom: 40%;
+        transform: skew(0, 0);
+        opacity: 1;
+        box-shadow: 0px 0px 10px;
+    }
+}
+
+.c1-img2 img {
+    height: 250px;
+    width: auto;
+
+    position: absolute;
+    right: 4%;
+    bottom: 5%;
+
+    opacity: 0;
+    transform: skew(-10deg, 8deg) scale(0.5);
+    animation: up2 1s ease forwards;
+    animation-delay: 0.8s;
+}
+
+@keyframes up2 {
+    to {
+        right: 6%;
+        bottom: 30%;
+        transform: skew(0, 0);
+        opacity: 1;
+        box-shadow: 0px 0px 10px;
+    }
+}
+
+.c1-img3 img {
+    height: 250px;
+    width: auto;
+
+    position: absolute;
+    right: 4%;
+    bottom: 5%;
+
+    opacity: 0;
+    transform: skew(-10deg, 8deg) scale(0.5);
+    animation: up3 1s ease forwards;
+    animation-delay: 1.7s;
+}
+
+@keyframes up3 {
+    to {
+        right: 10%;
+        bottom: 20%;
+        transform: skew(0, 0);
+        opacity: 1;
+        box-shadow: 0px 0px 10px;
+    }
+}
+
+/*CONTENT2*/
+.c2-text h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0px 0px 10px black;
+
+    position: absolute;
+    top: 6%;
+    left: 2%;
+}
+
+#package {
+    color: rgb(245, 182, 67);
+}
+
+.c2-option {
+    margin-top: 4%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.c2-card {
+    background-color: white;
+
+    transform: scale(0.5) translateY(300%);
+    opacity: 0.8;
+
+    animation: c2-hover 2s ease forwards;
+}
+
+
+@keyframes c2-hover {
+    to {
+        transform: translateY(10%);
+    }
+}
+
+.c2-card:hover{
+    opacity: 1;
+}
+
+.c2-card img {
+    height: 200px;
+    width: auto;
+}
+
+.c2-caption p {
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.c2-dropdown {
+    transform: translateY(-50px);
+    opacity: 0;
+    z-index: 0;
+
+    transition: all 0.8s ease;
+}
+
+.c2-card:hover .c2-dropdown {
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+/*C3*/
+.c3-text h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0px 0px 10px black;
+
+    position: absolute;
+    top: 6%;
+    left: 2%;
+}
+
+#book{
+    color: rgb(47, 129, 47);
+}
+
+.c3-input{
+    margin-top: 10%;
+}
+.tempah{
+    text-align: center;
+    background: linear-gradient(to bottom, rgb(47, 129, 47) 30%, transparent 100%);
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    height: 600px;
+    margin-top: 20px;
+    margin-left:30%;
+    margin-right: 30%;
+
+    animation: c3-slide 0.8s ease;
+}
+
+.tempah h1{
+    color: white;
+}
+
+.form{
+    padding-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.form input{
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+}
+
+.form font{
+    color: white;
+}
+
+/*C4*/
+.c4-text h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0px 0px 10px black;
+
+    position: absolute;
+    top: 6%;
+    left: 2%;
+}
+
+#contact {
+    color: rgb(245, 67, 67);
+}
+
+.c4-card {
+    margin-top: 10%;
+    display: flex;
+    justify-content: center;
+
+    background-color: rgb(245, 67, 67);
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 20px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+
+.c4-card li{
+    color: white;
+    font-size: 1.5rem;
+}
+
+.c4-card img{
+    height: 300px;
+    width: auto;
+    box-shadow: 0px 0px 10px;
+}
